@@ -2,7 +2,25 @@
 
 Complete dashboard for monitoring your AI agent swarm.
 
-## 📋 SETUP STEPS
+## 📋 DATA FILTERS CONFIGURED
+
+### HubSpot Pipeline
+**Owner ID:** 728033696 (Mat Weiss)  
+**Active Stages (5):**
+- Qualification (`c9e227ad...`)
+- Discovery (`997831554`)
+- Evaluation (`eb3b0309...`)
+- Confirmation (`94890f5c...`)
+- Negotiation (`17b10f58...`)
+
+### Google Calendar
+**Primary Calendar:** mat@craftable.com  
+**Range:** Today + 7 days  
+**Max Results:** 50 events
+
+---
+
+## 🚀 SETUP STEPS
 
 ### 1. Create Database Tables (2 min)
 
